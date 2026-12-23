@@ -1,0 +1,38 @@
+{
+  "candidate": "seed331 rank 19",
+  "screen": 0.05078125,
+  "audit_2m": {
+    "psd_check": {
+      "shape": [
+        4,
+        4
+      ],
+      "symmetric_error": 0.0,
+      "diag_error": 2.220446049250313e-16,
+      "min_eigenvalue": 0.7643627070424398,
+      "max_eigenvalue": 1.185809010386428,
+      "is_correlation_psd": true
+    },
+    "n_samples": 2000000,
+    "rejected": 100030,
+    "estimate": 0.050015,
+    "se": 0.00015413224804530686,
+    "wilson95_low": 0.049713769696470504,
+    "wilson95_high": 0.05031795889905675,
+    "above_alpha": true,
+    "certified_above_alpha_by_wilson95": false,
+    "consistent_with_validity": true,
+    "verdict": "INCONCLUSIVE_POINT_ESTIMATE_ABOVE_ALPHA"
+  },
+  "recheck_12m": {
+    "n_samples": 12000000,
+    "rejected": 600181,
+    "estimate": 0.050015083333333335,
+    "se": 6.292427643107564e-05,
+    "wilson95_low": 0.049891898003220754,
+    "wilson95_high": 0.05013855676310825,
+    "above_alpha": true,
+    "certified_above_alpha_by_wilson95": false,
+    "consistent_with_validity": true
+  }
+}

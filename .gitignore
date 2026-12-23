@@ -1,0 +1,24 @@
+# local environments and dependencies
+.deps/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# scratch, downloads and sandbox state
+.cache/
+.tmp/
+*.zip
+*.whl
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# very large raw simulation dumps are not committed
+results/raw/

@@ -1,0 +1,43 @@
+{
+  "seeds": [
+    {
+      "seed": 329,
+      "nfev": 5856,
+      "logged_screening_evaluations": 2535,
+      "screening_above_alpha": 696,
+      "best_screen_estimate": 0.05126953125,
+      "leads_audited": 24,
+      "audit_min_estimate": 0.0489995,
+      "audit_max_estimate": 0.049947,
+      "audit_certified_violations": 0,
+      "best_lead_screen": 0.05126953125,
+      "best_lead_audit": 0.049804
+    },
+    {
+      "seed": 330,
+      "nfev": 5856,
+      "logged_screening_evaluations": 2644,
+      "screening_above_alpha": 544,
+      "best_screen_estimate": 0.05108642578125,
+      "leads_audited": 24,
+      "audit_min_estimate": 0.048835,
+      "audit_max_estimate": 0.0498705,
+      "audit_certified_violations": 0,
+      "best_lead_screen": 0.05108642578125,
+      "best_lead_audit": 0.049213
+    },
+    {
+      "seed": 331,
+      "nfev": 5856,
+      "logged_screening_evaluations": 2854,
+      "screening_above_alpha": 641,
+      "best_screen_estimate": 0.0511474609375,
+      "leads_audited": 24,
+      "audit_min_estimate": 0.0492145,
+      "audit_max_estimate": 0.050015,
+      "audit_certified_violations": 0,
+      "best_lead_screen": 0.0511474609375,
+      "best_lead_audit": 0.049590875
+    }
+  ]
+}

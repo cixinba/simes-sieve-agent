@@ -1,0 +1,11 @@
+{
+  "candidate": "seed331 rank 19",
+  "n_samples": 100000000,
+  "rejected": 4987771,
+  "estimate": 0.04987771,
+  "se": 2.176922691442117e-05,
+  "z_vs_alpha": -5.617562832191906,
+  "seed": 202612234,
+  "chunk_size": 1000000,
+  "note": "new independent pseudo-random sample, same correlation matrix; resolves the 2M/12M marginal above-alpha reading as sampling noise"
+}

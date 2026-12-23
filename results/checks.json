@@ -1,0 +1,80 @@
+{
+  "thresholds_n4_alpha005": [
+    2.497705474412374,
+    2.241402727604947,
+    2.0802784525252744,
+    1.959963984540054
+  ],
+  "threshold_definition_residuals": [
+    -3.642919299551295e-17,
+    -8.673617379884035e-17,
+    9.020562075079397e-17,
+    3.469446951953614e-17
+  ],
+  "event_equivalence_n200k": {
+    "n": 200000,
+    "n_disagreements": 0,
+    "estimate_threshold_form": 0.04916,
+    "estimate_p_form": 0.04916
+  },
+  "two_pair_block": {
+    "analytic_probability": 0.05,
+    "mc_estimate": 0.049958,
+    "mc_n": 3000000,
+    "mc_standard_error": 0.00012583057392117917,
+    "correlation_is_singular_psd": true
+  },
+  "best_lead_independent_recheck": {
+    "screen_estimate": 0.05126953125,
+    "audit_estimate": 0.049804,
+    "recheck_estimate": 0.04985,
+    "recheck_wilson95": [
+      0.04963715362654929,
+      0.050063710988964435
+    ],
+    "psd_check": {
+      "shape": [
+        4,
+        4
+      ],
+      "symmetric_error": 0.0,
+      "diag_error": 1.1102230246251565e-16,
+      "min_eigenvalue": 0.7198218171347952,
+      "max_eigenvalue": 1.304996859460671,
+      "is_correlation_psd": true
+    }
+  },
+  "audit_verdict_counts_seed329": {
+    "FAILS_TO_CERTIFY_VIOLATION": 24
+  },
+  "audit_verdict_counts_all_seeds": {
+    "FAILS_TO_CERTIFY_VIOLATION": 71,
+    "INCONCLUSIVE_POINT_ESTIMATE_ABOVE_ALPHA": 1
+  },
+  "marginal_lead_100m_followup": {
+    "candidate": "seed331 rank 19",
+    "n_samples": 100000000,
+    "rejected": 4987771,
+    "estimate": 0.04987771,
+    "se": 2.176922691442117e-05,
+    "z_vs_alpha": -5.617562832191906,
+    "seed": 202612234,
+    "chunk_size": 1000000,
+    "note": "new independent pseudo-random sample, same correlation matrix; resolves the 2M/12M marginal above-alpha reading as sampling noise"
+  },
+  "wilson_example": [
+    0.2552885198782742,
+    0.36620957698280004
+  ],
+  "independent_reference": {
+    "n_samples": 2000000,
+    "rejected": 99884,
+    "estimate": 0.049942,
+    "se": 0.00015402564175487146,
+    "wilson95_low": 0.0496409787797154,
+    "wilson95_high": 0.05024475009623781,
+    "above_alpha": false,
+    "certified_above_alpha_by_wilson95": false,
+    "consistent_with_validity": true
+  }
+}

@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+title: "SIEVE: a falsification-first agent for the two-sided Gaussian Simes conjecture"
+message: "If you use this software, please cite the repository and the original mathematics papers listed in README.md."
+type: software
+authors:
+  - family-names: SIEVE Project
+    given-names: Contributors
+version: 0.1.0
+date-released: 2026-12-23
+license: MIT
+repository-code: "https://github.com/cixinba/simes-sieve-agent"
+keywords:
+  - multiple testing
+  - Simes inequality
+  - Gaussian correlation
+  - counterexample search
+  - evolutionary optimization
+  - reproducibility
